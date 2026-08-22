@@ -51,7 +51,7 @@ export const ContactSection: React.FC = () => {
       const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
 
       if (!serviceId || !templateId || !publicKey) {
-        throw new Error('EmailJS is not configured');
+        throw new Error('MISSING_EMAILJS_CONFIG');
       }
 
       await emailjs.send(
@@ -79,9 +79,28 @@ export const ContactSection: React.FC = () => {
         subject: '',
         message: '',
       });
-    } catch {
+    } catch (error) {
       setIsSubmitting(false);
-      setSubmitError('Message delivery is not configured yet. Add the EmailJS settings to send this form without leaving the portfolio.');
+
+      if (error instanceof Error && error.message === 'MISSING_EMAILJS_CONFIG') {
+        setSubmitError('Contact form is not configured for this deployment yet. Add VITE_EMAILJS_SERVICE_ID, VITE_EMAILJS_TEMPLATE_ID, and VITE_EMAILJS_PUBLIC_KEY in Vercel Environment Variables and redeploy.');
+        return;
+      }
+
+      const deliveryError =
+        typeof error === 'object' &&
+        error !== null &&
+        'text' in error &&
+        typeof (error as { text?: unknown }).text === 'string'
+          ? (error as { text: string }).text
+          : '';
+
+      if (deliveryError) {
+        setSubmitError(`Unable to send message: ${deliveryError}`);
+        return;
+      }
+
+      setSubmitError('Unable to send message right now. Verify EmailJS template fields, allowed domains, and your Vercel environment variables.');
     }
   };
 
