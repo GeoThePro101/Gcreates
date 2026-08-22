@@ -34,6 +34,10 @@ import healthPlusProjectImage from '../assets/projects/health plus.png';
 import tixifyProjectImage from '../assets/projects/tixify.png';
 import facebookCloneProjectImage from '../assets/projects/facebook clone.png';
 import skyFlierProjectImage from '../assets/projects/skyflier.png';
+import profilePortraitImage from '../assets/images/profile_portrait_1787113979951.jpg';
+import techWorkspaceImage from '../assets/images/tech_workspace_1787114050979.jpg';
+import attendanceMockupImage from '../assets/images/attendance_mockup_1787114033915.jpg';
+import tesdaBillingMockupImage from '../assets/images/tesda_billing_mockup_1787113995563.jpg';
 
 // Profile Data from Exact Resume
 export const profileData: ProfileData = {
@@ -51,8 +55,8 @@ export const profileData: ProfileData = {
   onlinejobs: 'https://v2.onlinejobs.ph/jobseekers/info/5284584',
   upwork: 'https://www.upwork.com/freelancers/~geofferson-co',
   portfolioUrl: 'https://geoco-porfolio.vercel.app',
-  avatarUrl: '/src/assets/images/profile_portrait_1787113979951.jpg',
-  workspaceImageUrl: '/src/assets/images/tech_workspace_1787114050979.jpg',
+  avatarUrl: profilePortraitImage,
+  workspaceImageUrl: techWorkspaceImage,
   heroDescription: "I'm an IT graduate with hands-on experience in software development, QA testing, administrative support, and data management. I combine technical skills with strong organization, attention to detail, and problem-solving to build solutions and support business operations effectively.",
   aboutIntro: 'IT professional with practical experience in software development, QA testing, technical support, UI/UX design, graphic design, and administrative operations. Experienced in developing and testing web-based systems, troubleshooting technical issues, organizing data and documentation, and supporting day-to-day business workflows. Proficient in AI-assisted tools for improving productivity, streamlining tasks, and supporting development and creative workflows. A versatile and detail-oriented professional who combines technical, creative, and administrative skills to deliver efficient, user-focused solutions and reliable business support.',
   aboutEducation: 'Bachelor of Science in Information Technology',
@@ -423,7 +427,7 @@ const featuredProjectsData: ProjectCaseStudy[] = [
     category: 'it',
     categoryLabel: 'Operations & Workflow Automation',
     shortDescription: 'An automated digital attendance tracking and scheduling platform developed to streamline time logging, shift planning, and administrative timesheet compilation.',
-    imageUrl: '/src/assets/images/attendance_mockup_1787114033915.jpg',
+    imageUrl: attendanceMockupImage,
     accentColor: 'emerald',
     problem: 'Manual paper logbooks and fragmented spreadsheets caused time-consuming data consolidation and transcription discrepancies during reporting periods.',
     solution: 'Designed a digital attendance logging workflow with structured timestamps, scheduling views, and automated spreadsheet reporting.',
@@ -444,7 +448,7 @@ const featuredProjectsData: ProjectCaseStudy[] = [
     category: 'hybrid',
     categoryLabel: 'Database Management & Web Development',
     shortDescription: 'A dynamic inventory control application with low-stock alerts, supplier order generation, and real-time transaction logging.',
-    imageUrl: '/src/assets/images/tesda_billing_mockup_1787113995563.jpg',
+    imageUrl: tesdaBillingMockupImage,
     accentColor: 'blue',
     problem: 'Physical retail and supply businesses struggle with stock discrepancies, delayed reorders, and disorganized paper receipts.',
     solution: 'Built a responsive inventory portal featuring relational database tables, automated SKU tracking, low-stock visual flags, and CSV export capabilities.',
@@ -465,7 +469,7 @@ const featuredProjectsData: ProjectCaseStudy[] = [
     category: 'it',
     categoryLabel: 'Technical Support & Operations',
     shortDescription: 'A centralized ticketing and issue dispatch portal facilitating rapid triage of hardware, software, and network support requests.',
-    imageUrl: '/src/assets/images/attendance_mockup_1787114033915.jpg',
+    imageUrl: attendanceMockupImage,
     accentColor: 'amber',
     problem: 'Unstructured email requests and verbal reports caused delays, untracked ticket resolution times, and miscommunicated IT issues.',
     solution: 'Engineered a clean ticket submission portal with priority labeling (Urgent, High, Medium, Low), SLA countdowns, and resolution logging.',
