@@ -404,26 +404,10 @@ export const ContactSection: React.FC = () => {
                     </p>
                   </div>
 
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    {/* Name */}
+                  <div className="grid grid-cols-1 gap-4">
                     <div className="space-y-1.5">
                       <label className="text-xs sm:text-sm font-black text-slate-900">
-                        Your Name
-                      </label>
-                      <input
-                        type="text"
-                        required
-                        placeholder="e.g. Alex Morgan"
-                        value={formData.name}
-                        onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                        className="w-full px-4 py-3 bg-slate-50 border-2 border-slate-200 hover:border-indigo-300 focus:border-indigo-600 focus:bg-white rounded-2xl text-xs sm:text-sm text-slate-950 font-bold placeholder-slate-400 focus:outline-none transition-all min-h-[48px]"
-                      />
-                    </div>
-
-                    {/* Email */}
-                    <div className="space-y-1.5">
-                      <label className="text-xs sm:text-sm font-black text-slate-900">
-                        Your Email Address
+                        Email Address
                       </label>
                       <input
                         type="email"
