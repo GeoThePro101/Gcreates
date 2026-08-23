@@ -63,10 +63,10 @@ export const ContactSection: React.FC = () => {
         templateId,
         {
           to_email: profileData.email,
-          from_name: formData.name,
+          from_name: formData.email,
           reply_to: formData.email,
           subject: formData.subject,
-          name: formData.name,
+          name: formData.email,
           email: formData.email,
           title: formData.subject,
           time: new Date().toLocaleString(),
